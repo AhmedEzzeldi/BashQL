@@ -1,0 +1,8 @@
+.users_auth.db
+.auth
+*.tmp
+*.tar.gz
+*.sha256
+.DS_Store
+iti_showcase.sql
+ITI_DB_showcase_dump.sql
