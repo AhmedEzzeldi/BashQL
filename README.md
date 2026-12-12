@@ -1,5 +1,7 @@
 # ⚡ BashQL Studio v3.3 — Enterprise Relational DBMS
 
+**Repository:** https://github.com/AhmedEzzeldi/BashQL
+
 ![POSIX Bash](https://img.shields.io/badge/Engine-POSIX%20Bash%204%2B-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
 ![Python 3](https://img.shields.io/badge/Studio%20Backend-Python%203.8%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![SQL Engine](https://img.shields.io/badge/SQL-DDL%20%7C%20DML%20%7C%20JOIN%20%7C%20ACID-0284C7?style=for-the-badge)
