@@ -1,0 +1,7 @@
+.git
+.gitignore
+.gitattributes
+.undo_history
+backups
+__pycache__
+*.pyc

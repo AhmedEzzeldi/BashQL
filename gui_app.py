@@ -3767,6 +3767,8 @@ class BashQLHandler(BaseHTTPRequestHandler):
             return self._send_json({"ok": ok_all, "output": "\n".join(parts)})
 
         if path == "/api/shutdown":
+            if os.environ.get("BASHQL_PUBLIC_DEMO") == "1":
+                return self._send_json({"ok": False, "error": "Shutdown disabled in public demo"}, 403)
             self._send_json({"ok": True})
             os._exit(0)
 
@@ -3781,8 +3783,9 @@ def find_free_port(preferred=8765):
 
 if __name__ == "__main__":
     ensure_auth_seeded(force_defaults=True)
-    port = int(os.environ.get("BASHQL_PORT", find_free_port(8765)))
-    server = ThreadingHTTPServer(("127.0.0.1", port), BashQLHandler)
+    host = os.environ.get("BASHQL_HOST", "127.0.0.1")
+    port = int(os.environ.get("PORT") or os.environ.get("BASHQL_PORT") or find_free_port(8765))
+    server = ThreadingHTTPServer((host, port), BashQLHandler)
     print(f"BashQL Studio v3.3 running at http://127.0.0.1:{port}", flush=True)
     try:
         server.serve_forever()
