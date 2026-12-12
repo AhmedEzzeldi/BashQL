@@ -1,7 +1,0 @@
-2026-12-12 11:03:15|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'departments' via SQL
-2026-12-12 11:05:23|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'employee' via SQL
-[2026-12-12 11:05:45] USER=Ahmed ROLE=ADMIN ALTER TABLE employee MODIFY COLUMN name -> name (str)
-2026-12-12 11:06:25|Ahmed(ADMIN)|DDL|SQL_ALTER_ADD|employee: added 'Bonus' (float)
-[2026-12-12 11:06:30] USER=Ahmed ROLE=ADMIN UNDO: Drop column employee.Bonus
-[2026-12-12 11:06:32] USER=Ahmed ROLE=ADMIN ALTER TABLE employee DROP COLUMN Bonus
-2026-12-12 11:07:39|Ahmed(ADMIN)|DDL|SQL_ALTER_ADD|employee: added 'dept_id' (int)

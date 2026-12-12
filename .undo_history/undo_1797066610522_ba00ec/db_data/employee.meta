@@ -1,4 +1,0 @@
-id|int|PK
-name|str|
-dept_id|int|
-FOREIGN KEY (dept_id) REFERENCES departments(dept_id)

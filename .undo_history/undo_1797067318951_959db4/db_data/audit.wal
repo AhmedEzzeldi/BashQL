@@ -1,6 +1,0 @@
-2026-12-12 11:21:58|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'department' via SQL
-2026-12-12 11:21:58|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'employee' via SQL
-2026-12-12 11:21:58|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'department' via SQL
-2026-12-12 11:21:58|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'employee' via SQL
-[2026-12-12 11:21:58] USER=Ahmed ROLE=ADMIN ALTER TABLE employee ADD FOREIGN KEY (dept_id) REFERENCES department(dept_id)
-[2026-12-12 11:21:58] USER=Ahmed ROLE=ADMIN UNDO: Unlink FK employee.dept_id

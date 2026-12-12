@@ -6,3 +6,7 @@
 .DS_Store
 iti_showcase.sql
 ITI_DB_showcase_dump.sql
+.undo_history/ 
+backups/ 
+__pycache__/ 
+*.pyc

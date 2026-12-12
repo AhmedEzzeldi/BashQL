@@ -1,6 +1,0 @@
-emp_id|int|PK
-full_name|str|
-job_title|str|
-salary|float|
-dept_id|int|
-FOREIGN KEY (dept_id) REFERENCES departments(dept_id)
