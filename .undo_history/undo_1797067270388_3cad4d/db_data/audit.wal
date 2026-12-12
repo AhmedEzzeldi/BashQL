@@ -1,0 +1,23 @@
+2026-12-12 11:03:15|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'departments' via SQL
+2026-12-12 11:05:23|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'employee' via SQL
+[2026-12-12 11:05:45] USER=Ahmed ROLE=ADMIN ALTER TABLE employee MODIFY COLUMN name -> name (str)
+2026-12-12 11:06:25|Ahmed(ADMIN)|DDL|SQL_ALTER_ADD|employee: added 'Bonus' (float)
+[2026-12-12 11:06:30] USER=Ahmed ROLE=ADMIN UNDO: Drop column employee.Bonus
+[2026-12-12 11:06:32] USER=Ahmed ROLE=ADMIN ALTER TABLE employee DROP COLUMN Bonus
+2026-12-12 11:07:39|Ahmed(ADMIN)|DDL|SQL_ALTER_ADD|employee: added 'dept_id' (int)
+[2026-12-12 11:07:49] USER=Ahmed ROLE=ADMIN ALTER TABLE employee ADD FOREIGN KEY (dept_id) REFERENCES departments(dept_id)
+[2026-12-12 11:08:16] USER=Ahmed ROLE=ADMIN UNDO: Drop column employee.dept_id
+[2026-12-12 11:08:26] USER=Ahmed ROLE=ADMIN UNDO: Drop column departments.dept_id
+[2026-12-12 11:08:30] USER=Ahmed ROLE=ADMIN ALTER TABLE employee DROP FOREIGN KEY (dept_id)
+[2026-12-12 11:08:30] USER=Ahmed ROLE=ADMIN ALTER TABLE employee ADD FOREIGN KEY (dept_id) REFERENCES departments(dept_id)
+[2026-12-12 11:09:07] USER=Ahmed ROLE=ADMIN ALTER TABLE departments MODIFY COLUMN dept_id -> dept_id (int)
+[2026-12-12 11:09:16] USER=Ahmed ROLE=ADMIN ALTER TABLE departments MODIFY COLUMN dept_id -> dept_id (int)
+[2026-12-12 11:09:45] USER=Ahmed ROLE=ADMIN UNDO: Drop column departments.dept_id
+[2026-12-12 11:10:07] USER=Ahmed ROLE=ADMIN UNDO: Unlink FK employee.dept_id
+[2026-12-12 11:10:10] USER=Ahmed ROLE=ADMIN ALTER TABLE employee DROP FOREIGN KEY (dept_id)
+2026-12-12 11:10:58|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'employee' via SQL
+2026-12-12 11:13:48|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'employee' via SQL
+[2026-12-12 11:16:11] USER=Ahmed ROLE=ADMIN ALTER TABLE employee RENAME TO employees
+2026-12-12 11:18:31|Ahmed(ADMIN)|DML|SQL_UPDATE|Updated 1 row(s) in 'employees' via SQL
+2026-12-12 11:18:35|Ahmed(ADMIN)|DML|SQL_UPDATE|Updated 1 row(s) in 'employees' via SQL
+2026-12-12 11:18:46|Ahmed(ADMIN)|DML|SQL_UPDATE|Updated 1 row(s) in 'employees' via SQL

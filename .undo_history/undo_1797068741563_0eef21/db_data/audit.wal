@@ -1,0 +1,19 @@
+2026-12-12 11:44:13|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'departments' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'employees' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'projects' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'departments' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'departments' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'departments' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'employees' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'employees' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'employees' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'employees' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'employees' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'projects' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'projects' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'projects' via SQL
+2026-12-12 11:44:13|Ahmed(ADMIN)|DDL|CREATE_INDEX|Created index on employees(emp_id)
+2026-12-12 11:44:13|Ahmed(ADMIN)|IO|SOURCE_SQL|Executed 15 statements from '/tmp/tmpr939uw6g.sql'
+[2026-12-12 11:44:14] USER=Ahmed ROLE=ADMIN ALTER TABLE employees ADD FOREIGN KEY (dept_id) REFERENCES departments(dept_id)
+[2026-12-12 11:44:14] USER=Ahmed ROLE=ADMIN ALTER TABLE projects ADD FOREIGN KEY (dept_id) REFERENCES departments(dept_id)
+[2026-12-12 11:46:31] USER=Ahmed ROLE=ADMIN UNDO: SQL Script / Transaction

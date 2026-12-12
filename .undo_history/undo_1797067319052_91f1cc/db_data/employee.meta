@@ -1,0 +1,4 @@
+emp_id|int|PK
+full_name|str|NOT NULL
+dept_id|int|
+FOREIGN KEY (dept_id) REFERENCES department(dept_id)

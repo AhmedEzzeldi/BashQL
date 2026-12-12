@@ -1,0 +1,10 @@
+2026-12-12 11:47:22|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'department' via SQL
+2026-12-12 11:47:22|Ahmed(ADMIN)|DDL|SQL_CREATE|Created table 'employee' via SQL
+2026-12-12 11:47:22|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'department' via SQL
+2026-12-12 11:47:22|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'employee' via SQL
+[2026-12-12 11:47:23] USER=Ahmed ROLE=ADMIN ALTER TABLE employee ADD FOREIGN KEY (dept_id) REFERENCES department(dept_id)
+2026-12-12 11:47:23|Ahmed(ADMIN)|DML|SQL_INSERT|Inserted 1 row into 'department' via SQL
+2026-12-12 11:47:23|Ahmed(ADMIN)|DML|SQL_UPDATE|Updated 1 row(s) in 'employee' via SQL
+2026-12-12 11:47:23|Ahmed(ADMIN)|DML|SQL_UPDATE|Updated 1 row(s) in 'employee' via SQL
+2026-12-12 11:47:23|Ahmed(ADMIN)|IO|SOURCE_SQL|Executed 2 statements from '/tmp/tmpj6_whi71.sql'
+[2026-12-12 11:47:23] USER=Ahmed ROLE=ADMIN ALTER TABLE employee DROP FOREIGN KEY (dept_id)

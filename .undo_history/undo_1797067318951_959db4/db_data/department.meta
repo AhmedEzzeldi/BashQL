@@ -1,0 +1,2 @@
+dept_id|int|pk||
+dept_name|str|||

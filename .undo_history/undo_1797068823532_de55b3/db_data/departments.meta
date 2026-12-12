@@ -1,0 +1,4 @@
+dept_id|int|pk||
+dept_name|str|||
+location|str|||
+budget|float|||

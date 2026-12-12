@@ -1,0 +1,3 @@
+emp_id|int|PK
+emp_name|str|
+dept_id|int|
